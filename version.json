@@ -1,6 +1,6 @@
 {
   "document_toolkit": {
-    "version": "2026-10-29.1",
+    "version": "2026-11-19",
     "download_url": "https://github.com/ethanmarshallharris-cell/Prosperident-toolkit/releases/latest",
     "notes": ""
   },
@@ -20,7 +20,7 @@
     "notes": ""
   },
   "pdf_to_excel": {
-    "version": "2026-10-22",
+    "version": "2026-11-12",
     "download_url": "https://www.prosperident.com/tool-suite",
     "notes": ""
   }
